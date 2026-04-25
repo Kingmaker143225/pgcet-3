@@ -1,0 +1,19 @@
+.topbar {
+  background: #f0f4fa;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.topbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.topbar-left { display: flex; gap: 20px; flex-wrap: wrap; }
+.topbar-item { display: flex; align-items: center; gap: 5px; }
+.icon { font-size: 14px; }

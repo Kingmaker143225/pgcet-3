@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy: #1a3a6b;
+  --navy-dark: #122a52;
+  --navy-light: #2a5298;
+  --orange: #e05a1e;
+  --orange-light: #f07030;
+  --white: #ffffff;
+  --light-gray: #f5f7fa;
+  --border: #d0d9e8;
+  --text: #222;
+  --text-muted: #555;
+  --shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; }
+
+h1, h2, h3, h4 {
+  font-family: 'Merriweather', serif;
+  line-height: 1.3;
+}
